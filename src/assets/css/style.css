@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-straight/css/uicons-thin-straight.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-straight/css/uicons-solid-straight.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-straight/css/uicons-bold-straight.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css");
+@import url("https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "Poppins-Black";
+  src: url("../font/Poppins/Poppins-Black.ttf");
+}
+@font-face {
+  font-family: "Poppins-light";
+  src: url("../font/Poppins/Poppins-Light.ttf");
+}
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url("../font/Poppins/Poppins-Medium.ttf");
+}
+body {
+  font-family: "Poppins-light";
+  cursor: default;
+}
+i {
+  line-height: 0 !important;
+}
+.main {
+  @apply h-fit xl:h-screen w-full flex relative;
+}
+.main.default {
+  background: #ffa17f;
+  background: -webkit-linear-gradient(to right, #00223e, #ffa17f);
+  background: linear-gradient(to right, #00223e, #ffa17f);
+}
+.main.moon {
+  background: #0f0c29;
+  background: -webkit-linear-gradient(to right, #24243e, #302b63, #0f0c29);
+  background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+}
+.main.sun {
+  background: #56ccf2;
+  background: -webkit-linear-gradient(to right, #2f80ed, #56ccf2);
+  background: linear-gradient(to right, #2f80ed, #56ccf2);
+}
+.main.cloud {
+  background: #1c92d2;
+  background: -webkit-linear-gradient(to left, #f2fcfe, #1c92d2);
+  background: linear-gradient(to left, #f2fcfe, #1c92d2);
+}
+.main.rain {
+  background: #8e9eab;
+  background: -webkit-linear-gradient(to left, #b5c5d3, #8e9eab);
+  background: linear-gradient(to left, #b5c5d3, #8e9eab);
+}
+.main.snow {
+  background: #e0eafc;
+  background: -webkit-linear-gradient(to right, #cfdef3, #e0eafc);
+  background: linear-gradient(to right, #cfdef3, #e0eafc);
+}
+.main.storm {
+  background-image: url("../image/storm.jpg");
+  background-size: cover;
+}
+.main.mist {
+  background-image: url("../image/mist.jpg");
+  background-position: center;
+  background-size: cover;
+}
+.main.error {
+  background: #000000;
+  background: -webkit-linear-gradient(to right, #434343, #000000);
+  background: linear-gradient(to right, #434343, #000000);
+}
+.animation-full {
+  @apply fixed w-full h-screen top-0 right-0 object-cover;
+}
+.animation-top {
+  @apply fixed w-48 h-48 xl:w-64 xl:h-64 -top-8 -right-8 xl:-top-10 xl:-right-10 2xl:w-80 2xl:h-80;
+}
+.sidebar {
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  border-right: 1px solid rgba(255, 255, 255, 0.31);
+  @apply w-1/5 h-screen overflow-y-hidden p-8 hidden flex-col relative xl:flex
+  transition-all duration-300;
+}
+.sidebar.sidebar-show {
+  @apply flex w-10/12 fixed z-[100] transition-all duration-300;
+}
+.content {
+  @apply w-full xl:w-4/5 h-fit xl:h-screen overflow-x-hidden xl:overflow-y-hidden p-8 relative z-50 2xl:pt-40;
+}
+.sidebar .active-location {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.31);
+  @apply flex gap-2 items-baseline pb-3;
+}
+.sidebar .active-location i {
+  @apply text-white;
+}
+.sidebar .active-location input {
+  @apply text-white text-lg bg-transparent outline-none;
+}
+.sidebar .active-location input::placeholder {
+  @apply text-white/50 text-sm italic;
+}
+.sidebar .manage-location {
+  background-color: rgba(255, 255, 255, 0.2);
+  @apply mt-8 p-2.5 text-white cursor-pointer text-center text-sm;
+}
+.manage-location ul.hide {
+  @apply hidden mt-5;
+}
+.manage-location ul.show {
+  @apply flex flex-col mt-5 pr-2 h-fit max-h-40 overflow-y-scroll overflow-x-hidden;
+}
+.manage-location ul li {
+  @apply flex justify-between mb-3;
+}
+
+.manage-location ul li:last-child {
+  @apply mb-0;
+}
+.manage-location ul li > div {
+  @apply flex gap-2;
+}
+.content i.menu {
+  @apply text-white text-xl lg:hidden;
+}
+.content p.city-name {
+  @apply text-5xl text-white;
+}
+.content p.date {
+  @apply text-white/80 mt-2;
+}
+.content div.weather-details {
+  @apply flex flex-col xl:flex-row w-full mt-10 items-start gap-5;
+}
+.content h1.degree {
+  font-family: "Poppins-Medium";
+  @apply text-[150px] text-white text-nowrap relative ;
+}
+.content h1.degree sup {
+  vertical-align: super;
+  @apply text-5xl absolute top-10;
+}
+.content p.weather-status {
+  font-family: "Poppins-Medium";
+  @apply text-6xl font-bold text-white;
+}
+.weather-more {
+  @apply flex flex-wrap w-full xl:w-1/5 gap-5 mt-5;
+}
+.weather-more > div {
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  border: 1px solid rgba(255, 255, 255, 0.31);
+  @apply w-full p-3 h-24 flex flex-col justify-between;
+}
+.weather-more p {
+  @apply text-white/80 text-sm;
+}
+.weather-more p span {
+  @apply mr-1.5;
+}
+.weather-more h2 {
+  font-family: "Poppins-Medium";
+  @apply text-white text-3xl text-nowrap;
+}
+p.feel-like {
+  @apply text-white/80 mt-3 text-nowrap;
+}
+.chart-wrapper {
+  @apply w-full h-80  absolute -bottom-8 right-0 px-5;
+}
+.chart-wrapper p {
+  @apply absolute top-8 text-xs text-white/80;
+}
+.weather-more-s2 {
+  @apply w-full xl:w-2/5;
+}
+.weather-more-s2 > div {
+  background: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  border: 1px solid rgba(255, 255, 255, 0.31);
+  @apply h-[212px] w-full  mt-5;
+}
+.weather-more-s2 > div:first-child {
+  @apply mt-0 xl:mt-5;
+}
+.forecast {
+  @apply p-3;
+}
+.forecast p {
+  @apply text-white/80 text-sm;
+}
+.forecast .days {
+  @apply w-full flex justify-between mt-5;
+}
+.forecast .days p {
+  @apply text-white/80 text-sm w-1/5 text-center;
+}
+.forecast .icons {
+  @apply w-full flex justify-between mt-1;
+}
+.forecast .icons i {
+  @apply text-white text-xl w-1/5 text-center;
+}
+.forecast .degrees {
+  @apply w-full flex justify-between mt-5;
+}
+.forecast .degrees p {
+  font-family: "Poppins-Medium";
+  @apply text-white text-xl w-1/5 text-center;
+}
+.forecast .chart-forecast {
+  @apply w-full flex justify-center text-center h-20 px-5 xl:px-8 2xl:px-12 py-2;
+}
+.loading-wrapper {
+  @apply w-full h-screen flex flex-col items-center justify-center;
+}
+p.error {
+  @apply text-xl text-white text-center;
+}
+::-webkit-scrollbar {
+  width: 2px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.473);
+  border-radius: 10px;
+}
