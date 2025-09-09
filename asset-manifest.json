@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/weather-practice/static/css/main.9c9257b2.css",
+    "main.js": "/weather-practice/static/js/main.fdbfaa04.js",
+    "static/media/storm.jpg": "/weather-practice/static/media/storm.46d7115ffa6a49ce0af0.jpg",
+    "static/media/mist.jpg": "/weather-practice/static/media/mist.b2b547329495c9b1bdbf.jpg",
+    "static/media/Poppins-Light.ttf": "/weather-practice/static/media/Poppins-Light.7641a0f76ca9ef6c252c.ttf",
+    "static/media/Poppins-Medium.ttf": "/weather-practice/static/media/Poppins-Medium.673ed42382ab264e0bf5.ttf",
+    "static/media/Poppins-Black.ttf": "/weather-practice/static/media/Poppins-Black.d8b850b920a5ef49d752.ttf",
+    "static/media/sun.svg": "/weather-practice/static/media/sun.ff2f7420a9884425001ff4673b227641.svg",
+    "static/media/sunset.svg": "/weather-practice/static/media/sunset.25976bc5459c1cd685c1ca1d9ac7b12d.svg",
+    "static/media/sunrise-alt.svg": "/weather-practice/static/media/sunrise-alt.73ace7cf5c16df61d4c083a2fcb66742.svg",
+    "index.html": "/weather-practice/index.html",
+    "main.9c9257b2.css.map": "/weather-practice/static/css/main.9c9257b2.css.map",
+    "main.fdbfaa04.js.map": "/weather-practice/static/js/main.fdbfaa04.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c9257b2.css",
+    "static/js/main.fdbfaa04.js"
+  ]
+}
